@@ -23,8 +23,8 @@ El diseño fue realizado utilizando Flexbox para lograr una estructura ordenada 
 ---
 
 ## 🔗 Enlace al proyecto
-Repositorio en GitHub: [Pega aquí tu enlace]  
-Deploy: [LINK](http://yomidev.github.io/newsletter/)
+Repositorio en GitHub: https://github.com/anakgomez23-maker/Articulo 
+Deploy: https://anakgomez23-maker.github.io/Articulo/ 
 ---
 
 ## 📝 Reflexión
